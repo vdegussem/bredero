@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Google Drive</title> <!-- Fake titel voor de geschiedenis -->
+</head>
+<body>
+    <script>
+        // De proxy of game die je wilt laden
+        var url = "JOUW_PROXY_LINK_HIER"; 
+
+        var win = window.open();
+        win.document.body.style.margin = '0';
+        win.document.body.style.height = '100vh';
+        var iframe = win.document.createElement('iframe');
+        iframe.style.border = 'none';
+        iframe.style.width = '100%';
+        iframe.style.height = '100%';
+        iframe.src = url;
+        win.document.body.appendChild(iframe);
+        
+        // Stuur de originele GitHub pagina direct naar Google om sporen te wissen
+        location.replace("https://google.com");
+    </script>
+</body>
+</html>
